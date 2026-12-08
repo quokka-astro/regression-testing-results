@@ -1,3 +1,3 @@
 # regression-testing-results
 
-Publicly accessible here: https://quokka-astro.github.io/regression-testing-results/nightly/
+Publicly accessible here: https://quokka-astro.github.io/regression-testing-results-new/
